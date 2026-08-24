@@ -1,0 +1,40 @@
+{
+  "name": "dsh-plugin-memos-code-retrospect",
+  "version": "0.2.0-beta.1",
+  "description": "订阅 turn/end 对本轮完整对话做 LLM 蒸馏（被否决方案/踩坑记录/工程约束），打 type:rejected_solution 标签写入 MemOS；编码任务时对 rejected_solution 记忆做检索权重提升。复用 MemOS 向量检索、归档淘汰、生命周期能力。",
+  "type": "module",
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/retrospect.test.mjs",
+    "test:integration": "node test/integration.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "plugin",
+    "memos",
+    "retrospect",
+    "rejected_solution",
+    "memory"
+  ],
+  "license": "MIT",
+  "author": "your-github-name <your-email@example.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-github-name/dsh-plugin-memos-code-retrospect.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-llm": "*",
+    "@deepseek-ai/schemastery": "*",
+    "@memtensor/memos-local-plugin": "*"
+  }
+}
