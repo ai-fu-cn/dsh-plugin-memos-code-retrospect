@@ -24,10 +24,10 @@
     "memory"
   ],
   "license": "MIT",
-  "author": "your-github-name <your-email@example.com>",
+  "author": "water <339079622@qq.com>",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/your-github-name/dsh-plugin-memos-code-retrospect.git"
+    "url": "git+https://github.com/water/dsh-plugin-memos-code-retrospect.git"
   },
   "engines": {
     "node": ">=18"
