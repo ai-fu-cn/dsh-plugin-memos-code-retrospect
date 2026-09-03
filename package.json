@@ -6,6 +6,7 @@
   "main": "dist/index.js",
   "files": [
     "dist",
+    "cordis.patch.yml",
     "README.md",
     "LICENSE"
   ],
@@ -31,6 +32,11 @@
   },
   "engines": {
     "node": ">=18"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
   },
   "dependencies": {
     "@deepseek-ai/dsh-llm": "*",

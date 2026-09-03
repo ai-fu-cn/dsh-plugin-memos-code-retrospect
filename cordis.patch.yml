@@ -1,0 +1,6 @@
+# dsh-plugin-memos-code-retrospect bundle patch
+# 编码对话复盘蒸馏：turn/end 蒸馏被否决方案/踩坑/约束写入 MemOS，
+# agent/pre-step 编码任务加权召回 rejected_solution 记忆。
+- insert:
+    - id: dsh-plugin-memos-code-retrospect
+      name: 'dsh-plugin-memos-code-retrospect'
